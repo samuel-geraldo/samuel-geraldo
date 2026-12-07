@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  5th-semester Information Systems student · data &amp; market enthusiast<br/>
-  I scrape, clean, and analyze market data, from IDX food stocks to rice prices.
+  5th-semester Computer Science student · data &amp; market enthusiast<br/>
+  Grit isn't a talent. It's a concept I compiled into a habit: show up, ship, repeat.
 </p>
 
 <p align="center">
