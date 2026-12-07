@@ -9,10 +9,10 @@
 </p>
 
 <p align="center">
-  5th-semester Computer Science student who reads markets through data.<br/>
-  Grit isn't a talent, it's a concept I compiled into a habit.
+  <b>5th-semester Computer Science student who reads markets through data.<br/>
+  Grit isn't a talent, it's a concept I compiled into a habit.</b>
 </p>
 
 <p align="center">
-  <img src="tech-stack.svg?v=4" width="820" alt="Python, SQL, pandas, NumPy, SciPy, scikit-learn, Jupyter, Matplotlib, Seaborn, Power BI, Streamlit, PostHog, SQLite, PostgreSQL, Neon, DBeaver, Playwright, Astro, Git, GitHub, GitHub Actions, Vercel, Claude Code, pytest, Google Colab, Kaggle, Linear, Figma, draw.io, Cisco Packet Tracer"/>
+  <img src="tech-stack.svg?v=5" width="820" alt="Python, SQL, pandas, NumPy, SciPy, scikit-learn, Jupyter, Matplotlib, Seaborn, Power BI, Streamlit, PostHog, SQLite, PostgreSQL, Neon, DBeaver, Playwright, Astro, Git, GitHub, GitHub Actions, Vercel, Claude Code, pytest, Google Colab, Kaggle, Linear, Figma, draw.io, Cisco Packet Tracer"/>
 </p>
