@@ -16,5 +16,5 @@
 <hr/>
 
 <p>
-  <img src="tech-stack.svg?v=10" width="820" alt="Python, SQL, pandas, NumPy, SciPy, scikit-learn, Jupyter, Matplotlib, Seaborn, Power BI, Streamlit, PostHog, SQLite, PostgreSQL, Neon, DBeaver, Playwright, Astro, Git, GitHub, GitHub Actions, Vercel, Claude Code, pytest, Google Colab, Kaggle, Linear, Figma, draw.io, Cisco Packet Tracer"/>
+  <img src="tech-stack-val.svg" width="820" alt="Python, SQL, pandas, NumPy, SciPy, scikit-learn, Jupyter, Matplotlib, Seaborn, Power BI, Streamlit, PostHog, SQLite, PostgreSQL, Neon, DBeaver, Playwright, Astro, Git, GitHub, GitHub Actions, Vercel, Claude Code, pytest, Google Colab, Kaggle, Linear, Figma, draw.io, Cisco Packet Tracer"/>
 </p>
