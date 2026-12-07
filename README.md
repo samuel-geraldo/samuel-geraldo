@@ -9,5 +9,10 @@
 </p>
 
 <p align="center">
+  5th-semester Information Systems student · data &amp; market enthusiast<br/>
+  I scrape, clean, and analyze market data, from IDX food stocks to rice prices.
+</p>
+
+<p align="center">
   <img src="tech-stack.svg?v=2" width="820" alt="Python, SQL, pandas, NumPy, SciPy, scikit-learn, Jupyter, Matplotlib, Seaborn, Power BI, Streamlit, PostHog, SQLite, PostgreSQL, Neon, DBeaver, Playwright, Astro, Git, GitHub, GitHub Actions, Vercel, Claude Code, pytest, Google Colab, Kaggle, Linear, Figma, draw.io, Cisco Packet Tracer"/>
 </p>
