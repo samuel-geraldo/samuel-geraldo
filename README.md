@@ -9,9 +9,10 @@
 </p>
 
 <p align="center">
-  5th-semester Computer Science student reading markets through data, with grit compiled into a daily habit.
+  5th-semester Computer Science student who reads markets through data.<br/>
+  Grit isn't a talent, it's a concept I compiled into a habit.
 </p>
 
 <p align="center">
-  <img src="tech-stack.svg?v=2" width="820" alt="Python, SQL, pandas, NumPy, SciPy, scikit-learn, Jupyter, Matplotlib, Seaborn, Power BI, Streamlit, PostHog, SQLite, PostgreSQL, Neon, DBeaver, Playwright, Astro, Git, GitHub, GitHub Actions, Vercel, Claude Code, pytest, Google Colab, Kaggle, Linear, Figma, draw.io, Cisco Packet Tracer"/>
+  <img src="tech-stack.svg?v=3" width="820" alt="Python, SQL, pandas, NumPy, SciPy, scikit-learn, Jupyter, Matplotlib, Seaborn, Power BI, Streamlit, PostHog, SQLite, PostgreSQL, Neon, DBeaver, Playwright, Astro, Git, GitHub, GitHub Actions, Vercel, Claude Code, pytest, Google Colab, Kaggle, Linear, Figma, draw.io, Cisco Packet Tracer"/>
 </p>
