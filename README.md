@@ -9,8 +9,7 @@
 </p>
 
 <p align="center">
-  5th-semester Computer Science student · data &amp; market enthusiast<br/>
-  Grit isn't a talent. It's a concept I compiled into a habit: show up, ship, repeat.
+  5th-semester Computer Science student reading markets through data, with grit compiled into a daily habit.
 </p>
 
 <p align="center">
