@@ -22,21 +22,21 @@
     <td valign="top" align="center" width="50%">
       <b>1 · Collect &amp; Store</b><br><br>
       <img src="tech-scraping.svg?v=3" alt="HAR, requests, Playwright"/>
-      <img src="tech-database.svg?v=4" alt="SQLite, PostgreSQL, DBeaver"/>
+      <img src="tech-database.svg?v=5" alt="SQLite, PostgreSQL, Neon, DBeaver"/>
       <br><br>
       <b>2 · Analyze</b><br><br>
       <img src="tech-analyze-1.svg?v=3" alt="Python, SQL, pandas, NumPy, SciPy, scikit-learn"/>
       <br>
-      <img src="tech-analyze-2.svg?v=3" alt="Jupyter"/>
+      <img src="tech-analyze-2.svg?v=4" alt="Jupyter, PostHog"/>
     </td>
     <td valign="top" align="center" width="50%">
       <b>3 · Visualize</b><br><br>
-      <img src="tech-viz.svg?v=3" alt="Power BI, Matplotlib, Seaborn"/>
+      <img src="tech-viz.svg?v=4" alt="Power BI, Matplotlib, Seaborn, Streamlit, Astro"/>
       <br><br>
       <b>4 · Workflow</b><br><br>
       <img src="tech-workflow-1.svg?v=3" alt="Git, GitHub, Google Colab, Kaggle, Claude Code, Linear"/>
       <br>
-      <img src="tech-workflow-2.svg?v=4" alt="Figma, draw.io, Cisco Packet Tracer, pytest, GitHub Actions"/>
+      <img src="tech-workflow-2.svg?v=5" alt="Figma, draw.io, Cisco Packet Tracer, pytest, GitHub Actions, Vercel"/>
     </td>
   </tr>
 </table>
