@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b>5th-semester Computer Science student who reads markets through data.<br/>
+  <b>5th-semester Computer Science student and aspiring data analyst.<br/>
   Grit isn't a talent, it's a concept I compiled into a habit.</b>
 </p>
 
