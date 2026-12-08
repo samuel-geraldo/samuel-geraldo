@@ -18,5 +18,5 @@
 <h3 align="center">Tech Stack</h3>
 
 <p align="center">
-  <img src="tech-stack-bw12.svg" width="820" alt="Python, SQL, pandas, NumPy, scikit-learn, Jupyter, Playwright, SQLite, PostgreSQL, DBeaver, Power BI, Matplotlib, Seaborn, Streamlit, Git, GitHub, pytest, Google Colab, Kaggle, draw.io, Figma, Linear, Claude Code"/>
+  <img src="tech-stack-bw13.svg" width="820" alt="Python, SQL, pandas, NumPy, scikit-learn, Jupyter, Playwright, SQLite, PostgreSQL, DBeaver, Power BI, Matplotlib, Seaborn, Streamlit, Git, GitHub, pytest, Google Colab, Kaggle, draw.io, Figma, Linear, Claude Code"/>
 </p>
